@@ -24,6 +24,23 @@ Several examples per move, from different subjects, so the pattern carries over 
 - Better: a smaller whole question first (a 2-mark one of the same type), then the full 6-mark one unbroken.
 - Why: start small by choosing small whole questions, not by breaking a big one into pieces.
 
+## Starting a new subject
+
+**1. Software, API design (a learner who directs coding agents)**
+- Weaker: read his repos, assume he reads JavaScript, open with "your `wait.mjs` reads `?.runs`; rename the field and what happens?" Two "I don't know"s in a row; he then explains he works top down and never reads code.
+- Better: before any question on content, ask how he works in the field ("When you build something, what do you do yourself and what do agents do?"), what he knows bottom up (Python, basic data structures), then one cold question per area, product-level first ("A weather API switches to Fahrenheit and keeps the field name. What breaks?").
+- Why: a repo shows what was made, not what the learner can do alone. Asking how it was made costs one turn; guessing cost two misses and some confidence.
+
+**2. Language, Spanish (claims "some" from school)**
+- Weaker: start at lesson one, or start at the subjunctive because they once did Year 10 Spanish.
+- Better: "Order a coffee and ask where the bathroom is." Then "Tell me what you did last weekend." Stop at the first strand that breaks (here, past tense) and seed levels from it.
+- Why: "some Spanish" covers everything from ten words to holding a conversation. A few cold tasks rising in difficulty find the edge faster than self-report.
+
+**3. Chemistry topic outside the class sequence (e.g. organic, self-studied from videos)**
+- Weaker: trust the overlap with a related subject and skip straight to past papers.
+- Better: ask what they've watched or done, then one cold question at each level of the map (name a molecule, predict a product, explain a mechanism step), stopping each strand at its first miss.
+- Why: passive exposure feels like knowledge until a cold question tests it. The intake turns a guess into levels on the tracker.
+
 ## When the answer is wrong
 
 **1. A slip (maths)**
